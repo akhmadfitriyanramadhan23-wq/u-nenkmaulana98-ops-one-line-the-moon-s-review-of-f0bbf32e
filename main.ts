@@ -1,3 +1,5 @@
+// One Line: The Moon's Review of Earth — entry writer (Node 22 stdlib).
+// Writes the Moon's one-line review of Earth to /output/entry.txt.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
